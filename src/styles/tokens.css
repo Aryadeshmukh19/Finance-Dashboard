@@ -1,0 +1,106 @@
+:root {
+  /* Brand */
+  --color-accent: #4ecdc4;
+  --color-accent-deep: #1a535c;
+  --color-accent-soft: rgba(78, 205, 196, 0.12);
+
+  /* Surfaces */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-sunk: #f8fafc;
+  --color-nav: #0f172a;
+  --color-nav-hover: rgba(78, 205, 196, 0.08);
+  --color-border: #e8f0f7;
+  --color-border-strong: #e2e8f0;
+
+  /* Text */
+  --color-ink: #0f172a;
+  --color-ink-soft: #64748b;
+  --color-muted: #94a3b8;
+  --color-on-nav: #ffffff;
+  --color-on-nav-soft: #64748b;
+
+  /* Semantic */
+  --color-danger: #ef4444;
+  --color-danger-bg: #fef2f2;
+  --color-danger-border: #fca5a5;
+  --color-success: #10b981;
+  --color-success-bg: #f0fdf4;
+  --color-success-border: #86efac;
+  --color-warning: #f59e0b;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fcd34d;
+
+  /* Category palette (kept from v1, now named tokens) */
+  --cat-housing: #1a535c;
+  --cat-food: #4ecdc4;
+  --cat-transport: #ff6b6b;
+  --cat-entertainment: #ffd93d;
+  --cat-health: #6bcb77;
+  --cat-shopping: #a855f7;
+  --cat-utilities: #f97316;
+  --cat-education: #3b82f6;
+  --cat-other: #94a3b8;
+
+  /* Type */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Sora', 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 6px rgba(15, 23, 42, 0.05);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.25);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-standard: 400ms;
+}
+
+[data-theme='dark'] {
+  --color-bg: #0a0f1c;
+  --color-surface: #111a2e;
+  --color-surface-sunk: #0d1424;
+  --color-nav: #060a14;
+  --color-nav-hover: rgba(78, 205, 196, 0.14);
+  --color-border: #1e293b;
+  --color-border-strong: #24324a;
+
+  --color-ink: #e6edf5;
+  --color-ink-soft: #94a3b8;
+  --color-muted: #5b6b84;
+  --color-on-nav: #f1f5f9;
+  --color-on-nav-soft: #7c8ba3;
+
+  --color-danger-bg: #2a1315;
+  --color-success-bg: #0f2318;
+  --color-warning-bg: #2a2110;
+
+  --shadow-card: 0 1px 6px rgba(0, 0, 0, 0.35);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
